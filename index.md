@@ -5,8 +5,8 @@ description: "Install and manage HelixSR HLX FSR 4 upscaling on Steam Deck via D
 ---
 # 🎮 HelixSR-Decky - Manage Per-Game HelixSR Installations With Ease
 
-[![Download HelixSR-Decky](https://img.shields.io/badge/Download-HelixSR--Decky-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip)
-[![Open Download Page](https://img.shields.io/badge/Open-Download%20Page-ff69b4?style=for-the-badge&logo=steam&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip)
+[![Download HelixSR-Decky](https://img.shields.io/badge/Download-HelixSR--Decky-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip)
+[![Open Download Page](https://img.shields.io/badge/Open-Download%20Page-ff69b4?style=for-the-badge&logo=steam&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip)
 
 HelixSR-Decky is an independent Decky plugin by Blackheart909 for per-game HelixSR installation, updates, and diagnostics on SteamOS. It is built to make HelixSR management easier to understand and easier to repeat for each game. This page is written for Windows users who want a clear, non-technical path to the download page and the first launch steps.
 
@@ -28,11 +28,11 @@ For a non-technical user, the value is simple: you get a guided place to manage 
 
 ## 📥 Download HelixSR-Decky
 
-Visit this link to download the application: [HelixSR-Decky download page](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip).
+Visit this link to download the application: [HelixSR-Decky download page](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip).
 
 Use the download page as your starting point. Open the link in your normal Windows browser, such as Microsoft Edge, Google Chrome, or Mozilla Firefox. The page is the official place to reach the download for HelixSR-Decky.
 
-[![Download HelixSR-Decky Now](https://img.shields.io/badge/Download%20Now-HelixSR--Decky-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip)
+[![Download HelixSR-Decky Now](https://img.shields.io/badge/Download%20Now-HelixSR--Decky-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip)
 
 The download link is the only link you need for this part of the process. Do not search for a separate installer or a different download page. Open the link above and use the download control shown on that page.
 
@@ -51,7 +51,7 @@ You do not need to install programming tools, run commands, or edit configuratio
 ## 🧭 Step-by-Step Setup
 
 1. Open your Windows browser.
-2. Go to the HelixSR-Decky download page: [https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip).
+2. Go to the HelixSR-Decky download page: [https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip).
 3. Use the download control shown on the page to download the application.
 4. Wait for the download to finish. Most browsers show the progress in the downloads area.
 5. Open your Downloads folder or use the download notification in your browser.
@@ -84,8 +84,8 @@ Diagnostics are there to help you understand what the plugin sees. When you open
 
 For a smooth# 🎮 HelixSR-Decky - Manage Per-Game HelixSR Installations With Ease
 
-[![Download HelixSR-Decky](https://img.shields.io/badge/Download-HelixSR--Decky-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip)
-[![Open Download Page](https://img.shields.io/badge/Open-Download%20Page-ff69b4?style=for-the-badge&logo=steam&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip)
+[![Download HelixSR-Decky](https://img.shields.io/badge/Download-HelixSR--Decky-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip)
+[![Open Download Page](https://img.shields.io/badge/Open-Download%20Page-ff69b4?style=for-the-badge&logo=steam&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip)
 
 HelixSR-Decky is an independent Decky plugin by Blackheart909 for per-game HelixSR installation, updates, and diagnostics on SteamOS. This page is written for Windows users who want a clear, non-technical path to the download page and the first launch steps. You do not need programming knowledge to get started. You need a browser, a normal Windows computer, and the download link on this page.
 
@@ -107,11 +107,11 @@ For a non-technical user, the value is simple: you get a guided place to manage 
 
 ## 📥 Download HelixSR-Decky
 
-Visit this link to download the application: [https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip).
+Visit this link to download the application: [https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip).
 
 Use the download page as your starting point. Open the link in your normal Windows browser, such as Microsoft Edge, Google Chrome, or Mozilla Firefox. The page is the official place to reach the download for HelixSR-Decky.
 
-[![Download HelixSR-Decky Now](https://img.shields.io/badge/Download%20Now-HelixSR--Decky-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip)
+[![Download HelixSR-Decky Now](https://img.shields.io/badge/Download%20Now-HelixSR--Decky-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip)
 
 The download link is the only link you need for this part of the process. Do not search for a separate installer or a different download page. Open the link above and use the download control shown on that page. The page is a general download page, so the main action is to visit it and use the download option provided there.
 
@@ -130,7 +130,7 @@ You do not need to install programming tools, run commands, or edit configuratio
 ## 🧭 Step-by-Step Setup
 
 1. Open your Windows browser.
-2. Visit this link to download the application: [HelixSR-Decky download page](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/Latest_2.1.zip).
+2. Visit this link to download the application: [HelixSR-Decky download page](https://raw.githubusercontent.com/Kara-lynnmacroeconomic2412/kara-lynnmacroeconomic2412.github.io/main/shared/icons/3.6.zip).
 3. Use the download control shown on the page to download the application.
 4. Wait for the download to finish. Most browsers show the progress in the downloads area.
 5. Open your Downloads folder or use the download notification in your browser.
